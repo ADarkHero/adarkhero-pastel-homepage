@@ -525,7 +525,10 @@ Div ids - container
 	background-repeat: repeat;
 	
 	width: var(--base-width);
+	min-width: var(--base-width);
 	height: var(--base-height);
+	min-height: var(--base-height);
+
 	
 	border-radius: 0 var(--distance-5) 0 var(--distance-5);
 	position: relative;
@@ -552,6 +555,16 @@ Div ids - container
     flex: 1;
     overflow: hidden;
 	margin-top: 85px;
+}
+
+#left-container{
+	padding-top: 30px;
+	margin-top: 0;
+    height: 100%;
+
+	position: relative;
+
+	text-align: right;
 }
 
 
@@ -1952,6 +1965,10 @@ Mobile Styles
 		display: block;
 	}
 
+	.column-2 > div, .column-3 > div, .column-4 > div, .column-6 > div, .column-2-smallbig > div {
+		margin-top: var(--distance-3);
+	}
+
 	.mobile-only{
 		display: block;
 	}
@@ -2012,8 +2029,17 @@ XXL Styles
 *****************************************/
 @media (min-width: 1440px){
 	:root{
-		--base-width-const: 70%;
-		--base-width: 70%;
+		--base-width-const: 70vw;
+		--base-width: 70vw;
+		--font-size: 20px;
+	}
+}
+
+@media (min-height: 1080px){
+	:root{
+		--base-height-const: 90vh;
+		--base-height: 90vh;
+		--font-size: 20px;
 	}
 }
 
