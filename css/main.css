@@ -1032,7 +1032,7 @@ Classes - Background images
     background-image: url("../img/smileys/candyheart.gif");
 }
 .table-bg-pelipper{
-	background-image: url("../img/likes/pelipper.png");
+	background-image: url("../img/likes/bg/pelipper.png");
 }
 
 
@@ -1320,6 +1320,15 @@ Classes - headline
 
 
 /*****************************************
+Classes - likes
+*****************************************/
+.table-likes > tbody > tr > td > img{
+	max-width: 40px;
+	max-height: 40px;
+}
+
+
+/*****************************************
 Classes - stamps
 *****************************************/
 .stamp {
@@ -1340,19 +1349,24 @@ Classes - stamps
 .stamp-background-image{
     background-size: cover;
     background-position: center;
+	filter: var(--sepia-filter);
+}
+
+.stamp-background-image:hover{
+	filter: unset;
 }
 
 .bg-stamp-music{
-	background-image: url(../img/likes/currently_listening.webp)
+	background-image: url(../img/likes/stamps/currently_listening.webp);
 }
 .bg-stamp-podcast{
-	background-image: url(../img/likes/currently_listening.png)
+	background-image: url(../img/likes/stamps/currently_listening.png);
 }
 .bg-stamp-game{
-	background-image: url(../img/likes/currently_playing.webp)
+	background-image: url(../img/likes/stamps/currently_playing.webp);
 }
 .bg-stamp-watch{
-	background-image: url(../img/likes/currently_watching.webp)
+	background-image: url(../img/likes/stamps/currently_watching.webp);
 }
 
 
