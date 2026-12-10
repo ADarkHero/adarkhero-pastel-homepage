@@ -1941,6 +1941,7 @@ Mobile Styles
 	#main-container{	
 		width: 90%;
 		max-width: 90%;
+		min-width: unset;
 		height: unset;
 		margin: auto;
 		margin-top: var(--distance-3);
